@@ -36,6 +36,6 @@ Due to the lack of a huge dataset with which to comprehensively train the networ
 * Zoom
 * Image resizing
 
-## Example over a representative dataset
+# Example over a representative dataset
 * Training dataset:
 * Augmented dataset:
