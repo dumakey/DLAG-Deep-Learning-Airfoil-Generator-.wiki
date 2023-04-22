@@ -28,7 +28,7 @@ The most representative training parameters to set up the case are the following
 * Training size (over the whole dataset provided)
 * Possibility to add additional datasets, on top of the main one
 
-## Dataset augmentation
+# Dataset augmentation
 Due to the lack of a huge dataset with which to comprehensively train the network, several techniques of data augmentation have been implemented, with the aid of OpenCV. The operations available are the following:
 * Rotation
 * Filtering
