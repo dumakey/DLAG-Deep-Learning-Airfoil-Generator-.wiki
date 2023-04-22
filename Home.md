@@ -14,3 +14,4 @@ Some of the contours used to train the VAE:
 <img src="https://user-images.githubusercontent.com/29286764/233787117-b49f5ae6-5b6a-493c-b23f-9bb77f6c45df.jpg"  width="200" height="150">
 <img src="https://user-images.githubusercontent.com/29286764/233787102-c610ef8a-623f-4d3f-bca9-737fd9bcd3e7.jpg"  width="200" height="150">
 <img src="https://user-images.githubusercontent.com/29286764/233787110-468b82e6-5fe0-4d75-b071-6a81082cf7e4.jpg"  width="200" height="150">
+<img src="https://user-images.githubusercontent.com/29286764/233787220-ef1226e2-0d66-41f4-a8bd-1fc50d5bb65d.jpg"  width="200" height="150">
