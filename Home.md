@@ -15,3 +15,27 @@ Some of the contours used to train the VAE:
 <img src="https://user-images.githubusercontent.com/29286764/233787102-c610ef8a-623f-4d3f-bca9-737fd9bcd3e7.jpg"  width="200" height="150">
 <img src="https://user-images.githubusercontent.com/29286764/233787110-468b82e6-5fe0-4d75-b071-6a81082cf7e4.jpg"  width="200" height="150">
 <img src="https://user-images.githubusercontent.com/29286764/233787220-ef1226e2-0d66-41f4-a8bd-1fc50d5bb65d.jpg"  width="200" height="150">
+
+# Training
+The most representative training parameters to set up the case are the following:
+* Latent dimension
+* Hidden layers dimension
+* Learning rate
+* Number of epochs
+* Regularization parameters: L1, L2, dropout
+* Batch size
+* Activation functions (Relu, LeakyRelu, Elu, Swish, Tanh, Sigmoid)
+* Training size (over the whole dataset provided)
+* Possibility to add additional datasets, on top of the main one
+
+## Dataset augmentation
+Due to the lack of a huge dataset with which to comprehensively train the network, several techniques of data augmentation have been implemented, with the aid of OpenCV. The operations available are the following:
+* Rotation
+* Filtering
+* Flipping
+* Zoom
+* Image resizing
+
+## Example over a representative dataset
+* Training dataset:
+* Augmented dataset:
