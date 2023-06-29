@@ -34,12 +34,12 @@ As for the output of the autoencoder, it will generate an unfolded array of the 
 
 As an example, the following pictures show a decomposition of the airfoil 2032c in its camber and thickness contours:
 
-<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/0d705ceb-023e-444d-b263-1bf51ec68444"  width="800" height="300">
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/0d705ceb-023e-444d-b263-1bf51ec68444"  width="400" height="300">
 
 Contour of the airfoil 2032c.
 ![image]()
 
-<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/52c7f34c-e4aa-4c48-a3c9-bed7dd597eda"  width="300" height="200">
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/52c7f34c-e4aa-4c48-a3c9-bed7dd597eda"  width="600" height="200">
 
 # Training
 The most representative training parameters to set up the case are the following:
