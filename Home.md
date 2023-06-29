@@ -36,7 +36,7 @@ As for the output of the autoencoder, it will generate an unfolded array of the 
 
 Contour of the airfoil 2032c.
 
-<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/f52147ce-d808-4e07-bfa8-171b1352def4"  width="300" height="200">    <img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/f97ee077-95cb-499d-bbb7-037dc97b5e8d"  width="300" height="200">
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/f52147ce-d808-4e07-bfa8-171b1352def4"  width="300" height="200">                        <img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/f97ee077-95cb-499d-bbb7-037dc97b5e8d"  width="300" height="200">
 
 Camber contour of the airfoil 2032c.                  Thickness contour of the airfoil 2032c.
 
