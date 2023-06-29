@@ -41,7 +41,12 @@ Contour of the airfoil 2032c.
 <img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/52c7f34c-e4aa-4c48-a3c9-bed7dd597eda"  width="680" height="150">
 
 # Training
+As has been explained in the previous section, the training process is composed of two: 
+1. One training session to train a VAE to recognize and generate camber contours
+2. A second training session to train another VAE to recognize and generate thickness contours
+
 The most representative training parameters to set up the case are the following:
+* Design parameters. A list of the available ones is stated in the previous section
 * Latent dimension
 * Hidden layers dimension
 * Learning rate
@@ -60,15 +65,32 @@ Due to the lack of a huge dataset with which to comprehensively train the networ
 * Zoom
 * Image resizing
 
+However, in order to generate realistic new samples, the only operation that has been used is the flipping.
+
 # Example over a representative dataset
-An original dataset made of 900 samples has been used to train the model. In order to cross-validate while training, the dataset was split in three subsets:
+An original dataset made of 679 samples has been used to train the model. In order to cross-validate while training, the dataset was split in three subsets:
 * Training dataset, used entirely to train the model. Size: 75% of the original's dataset size.
 * Cross-validation dataset, to assess the performance (overfitting/underfitting) of the model while training. Size: 12.5% of the original's dataset size.
 * Test dataset, to make predictions once the model is trained. Size: 12.5% of the original's dataset size.
 
 ## Results
 Down below there are some predicted contours over the set of test samples (unseen contours for the model).
-<img src="https://github.com/dumakey/CGAE/assets/29286764/4010c383-9a70-41c3-995a-4462ff3fd770"  width="1200" height="900">
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/c76b8dda-fe81-4d2a-b236-f0433b3d509e"  width="1200" height="900">
 
-As for the capability of the model to generate new samples (to sample from the latent space), some generated contours are shown hereafter. Even though the images exhibit quite a lot of noise in some cases, the mean contour can be easily identified. Furthermore, there is a good variety of shapes that demonstrate the ability of the encoder to sample in a well structured latent space.
-<img src="https://github.com/dumakey/CGAE/assets/29286764/a49f7fe3-17ce-4914-9c58-d9cc38d353f0"  width="1200" height="900">
+As for the capability of the model to generate new samples (to sample from the latent space), some generated contours are shown hereafter. Many cases of study have been analyzed, varying each one in the design parameter selected to train the VAE. In this results summary, two cases have been considered:
+* Case 1, in which the design parameter is the position of the maximum height of the contour, Xzmax
+* Case 2, in which the design parameters are the slope values at the chordwise position of the contour, x=0.2 and x=0.7. The design process is to find a contour that satisfies that at those x-locations, the slope of the contour (either camber of thickness) is as much close as possible to the ones specified (this value is not provided here, as it is a degree of freedom for the user).
+
+### Case 1: XZMAX
+ In this case the requirement to satisfy is **the chordwise position of the maximum height to be placed at x=0.5**
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/92cab0cd-867f-4f2e-a6db-62efe8821506"  width="1200" height="900">
+
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/fb74cad1-0c00-4390-a265-14a7611b57eb"  width="1200" height="900">
+
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/431bf150-11c8-46b0-b82f-551df40b6fbc"  width="1200" height="900">
+
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/e048e65f-9565-4e2c-8262-6189ad0d0530"  width="1200" height="900">
+
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/25c7e56c-079b-43a9-8cd5-379a59a19241"  width="1200" height="900">
+
+
