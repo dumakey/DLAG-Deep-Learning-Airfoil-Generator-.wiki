@@ -83,13 +83,13 @@ As for the capability of the model to generate new samples (to sample from the l
 
 ### Case 1: XZMAX
  In this case the requirement to satisfy is **the chordwise position of the maximum height to be placed at x=0.5**
-<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/92cab0cd-867f-4f2e-a6db-62efe8821506"  width="1200" height="900">
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/92cab0cd-867f-4f2e-a6db-62efe8821506"  width="400" height="300">
 
-<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/fb74cad1-0c00-4390-a265-14a7611b57eb"  width="1200" height="900">
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/fb74cad1-0c00-4390-a265-14a7611b57eb"  width="400" height="300">
 
-<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/431bf150-11c8-46b0-b82f-551df40b6fbc"  width="1200" height="900">
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/431bf150-11c8-46b0-b82f-551df40b6fbc"  width="400" height="300">
 
-<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/e048e65f-9565-4e2c-8262-6189ad0d0530"  width="1200" height="900">
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/e048e65f-9565-4e2c-8262-6189ad0d0530"  width="400" height="300">
 
 <img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/25c7e56c-079b-43a9-8cd5-379a59a19241"  width="400" height="300">
 
