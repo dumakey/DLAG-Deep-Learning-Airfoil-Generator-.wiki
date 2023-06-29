@@ -9,7 +9,9 @@ Variational autoencoders (VAE) prevent this discontinuity (unregularized latent 
 # Airfoil treatment
 An airfoil is a closed contour that must be treated in a specific manner, with the aim to obtain a smooth contour that satisfies the design requirements imposed. As opposed to the project CGAE, in which the aim was to generate random contours with the aid of a VAE, in this project the treatment of the contour of an airfoil has been different, since one of the key things of DLAG is that the architecture has to be able to produce contours at the same time that to satisfy certain design requirements. 
 The upper and lower contours can be expressed as a function of the camber and thickness contours:
-<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/839e0c9b-c1ce-41c2-b33a-21f1618d3e6d"  width="200" height="150">
+
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/839e0c9b-c1ce-41c2-b33a-21f1618d3e6d"  width="150" height="80">
+
 This way, the design process can be split in the design of the camber contour, and the design of the thickness contour. This is the strategy followed in this project in order to simplify the treatment of a closed contour and to avoid discontinuities in the contour that may have arisen had the contour not be split in these two contributions.
 
 ## Inputs & outputs
