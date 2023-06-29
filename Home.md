@@ -32,17 +32,13 @@ The user can activate **any of these parameters, either only one or more than on
 Thus, a sample of the dataset that will be fed to the network is an array made of of "N" design parameters (as many as the user decide) and (Nh x Nw) pixel intensity value, corresponding to the size of the picture (being Nh the number of pixels in the height direction, and Nw the number of pixels in the width direction).
 As for the output of the autoencoder, it will generate an unfolded array of the generated picture, with the same size as the input (Nh x Nw).
 
-<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/0d705ceb-023e-444d-b263-1bf51ec68444"  width="200" height="150">
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/0d705ceb-023e-444d-b263-1bf51ec68444"  width="300" height="200">
 
 Contour of the airfoil 2032c.
 
 <img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/f52147ce-d808-4e07-bfa8-171b1352def4"  width="200" height="150">
-
-Camber contour of the airfoil 2032c.
-
 <img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/f97ee077-95cb-499d-bbb7-037dc97b5e8d"  width="200" height="150">
-
-Thickness contour of the airfoil 2032c.
+Camber contour of the airfoil 2032c.   Thickness contour of the airfoil 2032c.
 
 # Training
 The most representative training parameters to set up the case are the following:
