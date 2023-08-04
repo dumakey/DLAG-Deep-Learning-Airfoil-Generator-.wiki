@@ -96,4 +96,9 @@ As for the capability of the model to generate new samples (to sample from the l
 
 <img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/25c7e56c-079b-43a9-8cd5-379a59a19241"  width="400" height="300">
 
+### Case 2: DZDX
+ In this case the requirement is to satisfy the values imposed on **the slope of the airfoil curve** at the chordwise position x=0.2.
 
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/8c012aad-3a73-42b8-a1a3-f9d32627367e"  width="400" height="300">
+
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/f47df539-10ff-41dc-a14b-884e4134ccd7"  width="400" height="300">
