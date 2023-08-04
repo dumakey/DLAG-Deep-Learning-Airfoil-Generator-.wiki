@@ -101,4 +101,4 @@ As for the capability of the model to generate new samples (to sample from the l
 
 <img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/8c012aad-3a73-42b8-a1a3-f9d32627367e"  width="400" height="300">
 
-<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/f47df539-10ff-41dc-a14b-884e4134ccd7"  width="400" height="300">
+<img src="https://github.com/dumakey/DLAG-Deep-Learning-Airfoil-Generator-/assets/29286764/0d91fae7-c662-46cc-9fb5-f707fc7ea68a"  width="400" height="300">
